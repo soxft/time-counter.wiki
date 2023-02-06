@@ -1,4 +1,4 @@
-## build
+## Build
 
 1. `git clone https://github.com/soxft/time-counter && cd time-counter`
 2. `go build -o counter main.go`
